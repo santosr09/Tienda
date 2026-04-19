@@ -1,0 +1,3 @@
+curl -X PUT http://localhost:8080/api/marcas/1 \
+-H "Content-Type: application/json" \
+-d '{"descripcion":"updated descripcion","status":0}'
