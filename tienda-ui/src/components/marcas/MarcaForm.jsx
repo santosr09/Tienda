@@ -1,0 +1,48 @@
+import React from 'react';
+import { Dialog, DialogActions, DialogContent, DialogTitle, TextField, Button } from '@mui/material';
+
+const MarcaForm = ({ open, onClose, onSubmit, formData, setFormData }) => {
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: value });
+  };
+
+  return (
+    <Dialog open={open} onClose={onClose}>
+      <DialogTitle>{formData.id ? 'Edit Marca' : 'New Marca'}</DialogTitle>
+      <DialogContent>
+        <TextField
+          label="ID"
+          value={formData.id}
+          name="id"
+          fullWidth
+          margin="dense"
+          disabled
+        />
+        <TextField
+          label="Descripcion"
+          value={formData.descripcion}
+          name="descripcion"
+          onChange={handleChange}
+          fullWidth
+          margin="dense"
+        />
+        <TextField
+          label="Status"
+          value={formData.status}
+          name="status"
+          onChange={handleChange}
+          fullWidth
+          margin="dense"
+          type="number"
+        />
+      </DialogContent>
+      <DialogActions>
+        <Button onClick={onClose}>Cancel</Button>
+        <Button onClick={onSubmit}>Save</Button>
+      </DialogActions>
+    </Dialog>
+  );
+};
+
+export default MarcaForm;

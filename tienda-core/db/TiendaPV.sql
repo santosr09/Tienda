@@ -34,14 +34,17 @@ CREATE TABLE producto (
 CREATE TABLE producto_almacen (
 	id BIGINT PRIMARY KEY,
 	id_producto BIGINT REFERENCES producto(id),
+	procentaje_utilidad DECIMAL(5,2),
 	existencia_maxima DECIMAL(10,2),
 	existencia_minima DECIMAL(10,2),
 	existencia_virtual DECIMAL(10,2),
 	existencia DECIMAL(10,2),
-	precio_compra_ultimo DECIMAL(10,2),
-	precio_compra_promedio DECIMAL(10,2),
+	precio_ultimo_compra DECIMAL(10,2),
+	precio_promedio_ponderado_compra DECIMAL(10,2),
+	precio_promedio_simple_compra DECIMAL(10,2),
 	precio_venta_minimo DECIMAL(10,2),
 	precio_venta_calculado DECIMAL(10,2),
+	precio_venta_sugerido DECIMAL(10,2),
 	precio_venta DECIMAL(10,2)
 );
 

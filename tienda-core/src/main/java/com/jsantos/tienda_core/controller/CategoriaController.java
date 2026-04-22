@@ -1,6 +1,6 @@
 package com.jsantos.tienda_core.controller;
 
-import com.jsantos.tienda_core.entity.Categoria;
+import com.jsantos.tienda_core.model.entity.Categoria;
 import com.jsantos.tienda_core.service.CategoriaService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

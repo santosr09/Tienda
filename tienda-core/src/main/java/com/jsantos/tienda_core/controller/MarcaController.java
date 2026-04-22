@@ -1,6 +1,6 @@
 package com.jsantos.tienda_core.controller;
 
-import com.jsantos.tienda_core.entity.Marca;
+import com.jsantos.tienda_core.model.entity.Marca;
 import com.jsantos.tienda_core.service.MarcaService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

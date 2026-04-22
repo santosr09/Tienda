@@ -1,0 +1,8 @@
+Procedimiento para dar de alta un nuevo producto en el catálogo.
+Campo DESCRIPCIÓN.
+Se compone de esta manera:
+<TIPO DE PRODUCTO> <MARCA> <PESO/CANTIDAD>
+¿Qué producto es?
+Está descripción a aparece al frente del producto y son las letras que tal vez más resaltan, depúes de las letras de la Marca (Lo que más se distingue, la mayoría de las veces en el envase es la marca).
+Es una mermelada, una mayonesa, un detergente, jabón corporal, jabón de tocador, pasta de dientes, etc.
+
