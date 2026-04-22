@@ -1,4 +1,4 @@
-package com.jsantos.tienda_core.entity;
+package com.jsantos.tienda_core.model.entity;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;
